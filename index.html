@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151d">
+  <title>Custom Football League</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">CFL</div><div><strong>CUSTOM</strong><span>FOOTBALL LEAGUE</span></div></div>
+      <div class="side-label">MENU PRINCIPAL</div>
+      <nav id="main-nav">
+        <button class="nav-btn active" data-view="dashboard"><span>◈</span> Tableau de bord</button>
+        <button class="nav-btn" data-view="teams"><span>♧</span> Clubs & effectifs</button>
+        <button class="nav-btn" data-view="players"><span>◎</span> Joueurs</button>
+        <button class="nav-btn" data-view="kits"><span>▤</span> Identité & sponsors</button>
+        <button class="nav-btn" data-view="league"><span>▦</span> Championnat</button>
+        <button class="nav-btn" data-view="draft"><span>✦</span> Draft</button>
+        <button class="nav-btn" data-view="matches"><span>⚽</span> Coup d'envoi</button>
+        <button class="nav-btn" data-view="career"><span>♜</span> Carrière</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="save-state"><i></i><span id="save-status">Sauvegarde locale activée</span></div>
+        <button class="small-side" id="export-btn">⇧ Exporter la sauvegarde</button>
+        <button class="small-side" id="import-btn">⇩ Importer une sauvegarde</button>
+        <input type="file" id="import-file" accept="application/json" hidden>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><div class="eyebrow">UNIVERS FOOTBALLISTIQUE PERSONNALISABLE</div><h1 id="page-title">Tableau de bord</h1></div><div class="top-actions"><span class="season-pill" id="season-label">SAISON 2026</span><button class="icon-btn" id="quick-save" title="Sauvegarder">▣</button></div></header>
+      <section id="view-dashboard" class="view active"></section>
+      <section id="view-teams" class="view"></section>
+      <section id="view-players" class="view"></section>
+      <section id="view-kits" class="view"></section>
+      <section id="view-league" class="view"></section>
+      <section id="view-draft" class="view"></section>
+      <section id="view-matches" class="view"></section>
+      <section id="view-career" class="view"></section>
+      <footer>Custom Football League <span>• Prototype jouable localement • 100 % gratuit</span></footer>
+    </main>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast" class="toast"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
